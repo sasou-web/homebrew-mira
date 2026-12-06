@@ -1,6 +1,6 @@
 cask "mira" do
-  version "0.9.25"
-  sha256 "e231b21800dde05fb6428f12959cc74702fc202e50f948945545691ce902c3ab"
+  version "0.9.26"
+  sha256 "503f0da7461b32db022b28616a91970b4d23477cf166e6effdd4135308a55bf7"
 
   url "https://github.com/sasou-web/Mira/releases/download/v#{version}/Mira-#{version}-mac-arm64.dmg"
   name "Mira"
