@@ -10,6 +10,10 @@ permissions:
 jobs:
   install:
     runs-on: macos-15
+    env:
+      # Homebrew's online audit asks GitHub's API: anonymous, the runner's shared address runs out of its 60 requests an
+      # hour (0.9.27, 0.9.28 and 0.9.30 failed there); the workflow's own read-only token lifts that limit.
+      HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v5
       - name: Tap this checkout
