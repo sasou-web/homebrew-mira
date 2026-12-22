@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "4ea89259-3350-45b0-8045-f1ab627214dd",
+    "name": "Mira",
+    "description": "What Mira for Windows, Mac and iPhone ask of this server: the party link, guests without an account, downloads on the server PC, subtitles found automatically.",
+    "overview": "The server side of Mira for Windows, Mac and iPhone.",
+    "owner": "sasou-web",
+    "category": "General",
+    "versions": [
+      {
+        "version": "0.9.32.1",
+        "changelog": "https://github.com/sasou-web/Mira/pull/928",
+        "targetAbi": "10.9.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/sasou-web/homebrew-mira/7e6fd437fd368b81c737c2e7fa98ddae4072cb8f/trial/mira-jellyfin-0.9.32.1.zip",
+        "checksum": "6f13b4e1fad2db3375e707c1da519b95",
+        "timestamp": "2026-12-22T13:38:58Z"
+      }
+    ]
+  }
+]
